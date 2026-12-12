@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Twin-lug bracket",
+  "features": [
+    [
+      [
+        20,
+        70,
+        25
+      ],
+      "Main bore \u00d840 mm"
+    ],
+    [
+      [
+        60,
+        23,
+        25
+      ],
+      "Base hole \u00d810 mm"
+    ]
+  ]
+}

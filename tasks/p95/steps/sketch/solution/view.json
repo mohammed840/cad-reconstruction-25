@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Cross-drilled hexagonal block",
+  "features": [
+    [
+      [
+        15.75,
+        -38,
+        60
+      ],
+      "Cross bore \u00d831.5 mm"
+    ],
+    [
+      [
+        60,
+        0,
+        30
+      ],
+      "Base height 30 mm"
+    ]
+  ]
+}

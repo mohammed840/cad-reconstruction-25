@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Cutaway mounting flange",
+  "features": [
+    [
+      [
+        -30,
+        0,
+        35
+      ],
+      "Main bore \u00d860 mm"
+    ],
+    [
+      [
+        -60,
+        10.5,
+        30
+      ],
+      "Lug bore \u00d821 mm"
+    ]
+  ]
+}

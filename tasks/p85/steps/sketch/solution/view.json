@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Flanged pipe tee",
+  "features": [
+    [
+      [
+        7.5,
+        0,
+        25
+      ],
+      "Bore \u00d815 mm"
+    ],
+    [
+      [
+        12.5,
+        0,
+        25
+      ],
+      "Flange \u00d825 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

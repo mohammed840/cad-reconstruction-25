@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Stepped slot bracket",
+  "features": [
+    [
+      [
+        18,
+        -18,
+        12
+      ],
+      "Foot height 12 mm"
+    ],
+    [
+      [
+        78,
+        -10,
+        30
+      ],
+      "Raised end height 30 mm"
+    ]
+  ]
+}

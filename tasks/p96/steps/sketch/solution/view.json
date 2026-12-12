@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "V-shaped drilled yoke",
+  "features": [
+    [
+      [
+        5,
+        0,
+        40
+      ],
+      "Pivot \u00d810 mm"
+    ],
+    [
+      [
+        -15,
+        0,
+        40
+      ],
+      "Pivot end R15 mm"
+    ]
+  ]
+}

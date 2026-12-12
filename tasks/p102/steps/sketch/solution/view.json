@@ -1,0 +1,36 @@
+{
+  "camera": [
+    1,
+    0,
+    0
+  ],
+  "right": [
+    0,
+    1,
+    0
+  ],
+  "title": "Stepped clevis",
+  "features": [
+    [
+      [
+        0,
+        20,
+        140
+      ],
+      "Clevis gap 40 mm"
+    ],
+    [
+      [
+        0,
+        20,
+        15
+      ],
+      "Lower shaft \u00d840 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

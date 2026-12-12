@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Cross-drilled stepped shaft",
+  "features": [
+    [
+      [
+        4,
+        0,
+        72
+      ],
+      "Axial bore \u00d88 mm"
+    ],
+    [
+      [
+        10,
+        0,
+        65
+      ],
+      "Upper shaft \u00d820 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

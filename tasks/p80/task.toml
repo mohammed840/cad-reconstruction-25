@@ -1,0 +1,26 @@
+multi_step_reward_strategy = "final"
+schema_version = "1.4"
+
+[metadata]
+category = "hardware-design"
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+cpus = 2
+memory_mb = 4096
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 180
+
+[[steps]]
+name = "reconstruct"
+artifacts = [{ source = "/app/submitted.step", destination = "submitted.step" }]
+min_reward = { valid_step = 1 }
+
+[[steps]]
+name = "sketch"
+[steps.verifier]
+timeout_sec = 1800

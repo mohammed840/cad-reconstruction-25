@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Pointed crosshead",
+  "features": [
+    [
+      [
+        28,
+        100,
+        44.8
+      ],
+      "Shaft width 56 mm"
+    ],
+    [
+      [
+        20,
+        10,
+        44.8
+      ],
+      "Mouth 40 mm"
+    ]
+  ]
+}

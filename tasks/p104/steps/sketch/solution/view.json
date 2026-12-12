@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Octagonal mug",
+  "features": [
+    [
+      [
+        21,
+        0,
+        36.5
+      ],
+      "Handle thickness 3 mm"
+    ],
+    [
+      [
+        0,
+        0,
+        3
+      ],
+      "Floor height 3 mm"
+    ]
+  ]
+}

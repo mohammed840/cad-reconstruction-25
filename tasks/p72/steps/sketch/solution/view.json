@@ -1,0 +1,31 @@
+{
+  "camera": [
+    1,
+    0,
+    0
+  ],
+  "right": [
+    0,
+    1,
+    0
+  ],
+  "title": "Ribbed bearing mount",
+  "features": [
+    [
+      [
+        37.5,
+        -25,
+        55
+      ],
+      "Bore \u00d820 mm"
+    ],
+    [
+      [
+        37.5,
+        -25,
+        65
+      ],
+      "Boss \u00d840 mm"
+    ]
+  ]
+}

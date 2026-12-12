@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Stepped port housing",
+  "features": [
+    [
+      [
+        71,
+        0,
+        10
+      ],
+      "Flange \u00d8142 mm"
+    ],
+    [
+      [
+        34.5,
+        0,
+        72
+      ],
+      "Upper body OD 86 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Round cup",
+  "features": [
+    [
+      [
+        0,
+        0,
+        3
+      ],
+      "Base thickness 3 mm"
+    ],
+    [
+      [
+        14,
+        0,
+        0
+      ],
+      "Base \u00d828 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

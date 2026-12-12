@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Angled eye lug",
+  "features": [
+    [
+      [
+        12.5,
+        0,
+        35
+      ],
+      "Vertical bore \u00d825 mm"
+    ],
+    [
+      [
+        25,
+        0,
+        20
+      ],
+      "Boss OD 50 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

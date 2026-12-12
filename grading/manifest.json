@@ -1,0 +1,127 @@
+[
+  {
+    "page": 56,
+    "design": "Flanged sleeve",
+    "orientation": "Longitudinal center section through the sleeve axis, axis horizontal, wide flange at right."
+  },
+  {
+    "page": 66,
+    "design": "V-notch eye plate",
+    "orientation": "Face-on elevation looking into the eye, notch above the circular eye."
+  },
+  {
+    "page": 67,
+    "design": "Two-hole link",
+    "orientation": "Face-on outline looking along the bore axes, larger eye at lower left and smaller at upper right."
+  },
+  {
+    "page": 68,
+    "design": "Bent three-hole plate",
+    "orientation": "Broad flat face showing the holes, upper branch to upper right and drilled branch to lower right."
+  },
+  {
+    "page": 72,
+    "design": "Ribbed bearing mount",
+    "orientation": "Side elevation looking down the bearing bore, base horizontal, cylindrical boss at left and triangular rib sloping down to the right."
+  },
+  {
+    "page": 76,
+    "design": "Pointed crosshead",
+    "orientation": "Broad face showing the pointed end upwards and the transverse head at the bottom."
+  },
+  {
+    "page": 77,
+    "design": "Cutaway mounting flange",
+    "orientation": "Axial face view looking into the large bore, projecting rectangular neck upward, lugs along the horizontal axis. Preserve the actual submitted extent of the part."
+  },
+  {
+    "page": 79,
+    "design": "Hollow vase",
+    "orientation": "Front elevation of the outer vessel profile with neck up and foot down."
+  },
+  {
+    "page": 80,
+    "design": "Stepped port housing",
+    "orientation": "Vertical central section of the port housing, mounting flange at bottom, main axis vertical."
+  },
+  {
+    "page": 83,
+    "design": "Slotted bridge bracket",
+    "orientation": "Long side section along the central plane of the bridge, showing its stepped outline, lower mounting foot at left and high bridge at right."
+  },
+  {
+    "page": 84,
+    "design": "Angled eye lug",
+    "orientation": "Long side center section of the arm with the large bore axis vertical at right and the inclined end descending left."
+  },
+  {
+    "page": 85,
+    "design": "Flanged pipe tee",
+    "orientation": "Longitudinal center section of the tee, main tube horizontal, branch up."
+  },
+  {
+    "page": 86,
+    "design": "Twin-lug bracket",
+    "orientation": "Broad face looking into the large round bore, round boss at the top and base edge horizontal."
+  },
+  {
+    "page": 87,
+    "design": "Cross-drilled stepped shaft",
+    "orientation": "Longitudinal center section along the shaft, with the smaller cylindrical end uppermost and head at the bottom."
+  },
+  {
+    "page": 88,
+    "design": "Helical auger",
+    "orientation": "Side elevation of the complete auger with axis horizontal and pointed tip to the right; show geometry actually present in the STEP."
+  },
+  {
+    "page": 89,
+    "design": "Stepped slot bracket",
+    "orientation": "Side elevation perpendicular to the long side of the bracket; lower rounded end at left, raised notched end at right."
+  },
+  {
+    "page": 92,
+    "design": "Recessed three-hole cover",
+    "orientation": "Face-on plan looking into the recess, single upper hole and two lower holes."
+  },
+  {
+    "page": 93,
+    "design": "Three-eye linkage",
+    "orientation": "Broad elevation looking along the two small end-eye axes, linkage spanning horizontally with the middle raised."
+  },
+  {
+    "page": 95,
+    "design": "Cross-drilled hexagonal block",
+    "orientation": "Elevation facing a flat face of the upper hexagon and lower base; upright, one upper bore viewed head-on and base horizontal."
+  },
+  {
+    "page": 96,
+    "design": "V-shaped drilled yoke",
+    "orientation": "Face-on view of the V shape, pivot at left, arms opening right."
+  },
+  {
+    "page": 97,
+    "design": "Arched bearing block",
+    "orientation": "End elevation looking straight into the large through-bore, flat base horizontal at bottom."
+  },
+  {
+    "page": 99,
+    "design": "Upright tube mount",
+    "orientation": "Front elevation facing the broad upright plates, two mounting ears at the top, central tube upright."
+  },
+  {
+    "page": 102,
+    "design": "Stepped clevis",
+    "orientation": "Vertical central section showing the clevis slot open at the top and the stepped shaft extending down."
+  },
+  {
+    "page": 103,
+    "design": "Round cup",
+    "orientation": "Vertical central section in the handle plane, rim horizontal at the top and handle on the right."
+  },
+  {
+    "page": 104,
+    "design": "Octagonal mug",
+    "orientation": "Front elevation in the handle plane, upright, handle at right."
+  }
+]

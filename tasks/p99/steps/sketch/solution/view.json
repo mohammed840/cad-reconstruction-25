@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Upright tube mount",
+  "features": [
+    [
+      [
+        58,
+        -5,
+        127.5
+      ],
+      "Upper holes \u00d815 mm"
+    ],
+    [
+      [
+        30,
+        0,
+        40
+      ],
+      "Tube OD 60 mm"
+    ]
+  ]
+}

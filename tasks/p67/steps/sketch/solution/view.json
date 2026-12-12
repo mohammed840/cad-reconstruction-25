@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Two-hole link",
+  "features": [
+    [
+      [
+        40,
+        0,
+        20
+      ],
+      "Large eye \u00d880 mm"
+    ],
+    [
+      [
+        182.68,
+        105.51,
+        20
+      ],
+      "Small eye \u00d840 mm"
+    ]
+  ]
+}

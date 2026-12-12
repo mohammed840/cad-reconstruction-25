@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "V-notch eye plate",
+  "features": [
+    [
+      [
+        22.5,
+        0,
+        50
+      ],
+      "Eye \u00d845 mm"
+    ],
+    [
+      [
+        0,
+        76,
+        50
+      ],
+      "Notch depth 20 mm"
+    ]
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Bent three-hole plate",
+  "features": [
+    [
+      [
+        28,
+        0,
+        10
+      ],
+      "3 \u00d7 \u00d814 mm"
+    ],
+    [
+      [
+        51,
+        -30,
+        10
+      ],
+      "Adjacent hole offsets 30 \u00d7 30 mm"
+    ]
+  ]
+}

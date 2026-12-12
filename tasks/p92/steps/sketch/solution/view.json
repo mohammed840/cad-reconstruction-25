@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    0,
+    1
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Recessed three-hole cover",
+  "features": [
+    [
+      [
+        10,
+        88,
+        30
+      ],
+      "3 \u00d7 \u00d820 mm"
+    ],
+    [
+      [
+        15,
+        88,
+        30
+      ],
+      "Boss \u00d830 mm"
+    ]
+  ]
+}

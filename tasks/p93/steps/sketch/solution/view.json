@@ -1,0 +1,31 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Three-eye linkage",
+  "features": [
+    [
+      [
+        110,
+        -20,
+        2
+      ],
+      "End eyes \u00d820 mm"
+    ],
+    [
+      [
+        0,
+        0,
+        30
+      ],
+      "Central ring height 30 mm"
+    ]
+  ]
+}

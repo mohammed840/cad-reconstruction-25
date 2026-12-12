@@ -1,0 +1,31 @@
+{
+  "camera": [
+    1,
+    0,
+    0
+  ],
+  "right": [
+    0,
+    1,
+    0
+  ],
+  "title": "Arched bearing block",
+  "features": [
+    [
+      [
+        45,
+        24,
+        30
+      ],
+      "Bore \u00d848 mm"
+    ],
+    [
+      [
+        45,
+        0,
+        60
+      ],
+      "Outer arch R30 mm"
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    0,
+    0,
+    1
+  ],
+  "title": "Flanged sleeve",
+  "features": [
+    [
+      [
+        45,
+        0,
+        85
+      ],
+      "Flange OD 90 mm"
+    ],
+    [
+      [
+        15,
+        0,
+        50
+      ],
+      "Bore \u00d830 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}

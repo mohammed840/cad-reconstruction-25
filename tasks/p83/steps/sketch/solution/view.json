@@ -1,0 +1,36 @@
+{
+  "camera": [
+    0,
+    -1,
+    0
+  ],
+  "right": [
+    1,
+    0,
+    0
+  ],
+  "title": "Slotted bridge bracket",
+  "features": [
+    [
+      [
+        135,
+        0,
+        108
+      ],
+      "Top thickness 18 mm"
+    ],
+    [
+      [
+        0,
+        0,
+        18
+      ],
+      "Foot thickness 18 mm"
+    ]
+  ],
+  "section_at": [
+    0,
+    0,
+    0
+  ]
+}
